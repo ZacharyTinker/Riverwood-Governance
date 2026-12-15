@@ -90,7 +90,7 @@ Reference to [Section XX Article #]  - is a reference to sections of the 2023 Ma
 
 ## Article 6 - Governance Authority [^6]
 
-- The Governance Authority shall consist of all pastors on staff, licensed by The Great Lakes District of The Christian and Missionary Alliance, elders, Head Deacon or Head Deaconess, Head Trustee, Disciplemaking Ministries Director, Secretary and Treasurer. This Board shall consist of at least nine members. 
+- The Governance Authority shall consist of all pastors on staff, licensed by The Great Lakes District of The Christian and Missionary Alliance, elders, Care Ministries Coordinator, Head Trustee, Disciplemaking Ministries Director, Secretary and Treasurer. This Board shall consist of at least nine members. 
 
 - A quorum shall be 50% of the members of the Governance Authority. 
 
@@ -99,16 +99,17 @@ Reference to [Section XX Article #]  - is a reference to sections of the 2023 Ma
 - The Governance Authority shall appoint all committees deemed necessary. The Governance Authority may fill any vacancies that arise in elected offices. These appointed offices will then serve until the next annual election of officers. The Governance Authority shall set the number of each committee according to the church's ministry needs. 
 
 ### Church Policy Manual
-- The Governance Authority shall establish and maintain an official Church Policy Manual containing administrative policies, responsibilities, and operational procedures for the Governance Authority, church committees, and ministries.
+- The Governance Authority shall establish and maintain an official Church Policy Manual to supplement these Bylaws. The Manual shall define policies, administrative procedures, ministry responsibilities, and areas of oversight for offices and leaders named in these Bylaws, as well as additional roles and ministries established by the Governance Authority.
+- In areas not otherwise prescribed by these Bylaws, the Governance Authority may establish additional ministries and roles and assign or revise responsibilities and areas of oversight through the Church Policy Manual. Such assignments shall not change the selection, terms, membership, or powers of offices and committees established by these Bylaws.
 - Policies in the Church Policy Manual may be adopted, amended, or repealed by vote of the Governance Authority at a properly constituted meeting, in accordance with applicable voting requirements. The Manual may address meeting schedules, parliamentary procedures, in-person and electronic voting procedures where authorized, financial administration, ministry operations, and safety and security policies.
-- No policy or procedure shall supersede or conflict with these Bylaws, applicable law, or the governing documents of The Christian and Missionary Alliance. The Church Policy Manual shall not amend these Bylaws.
+- The Church Policy Manual shall not supersede or conflict with these Bylaws, applicable law, or the governing documents of The Christian and Missionary Alliance. In any conflict between the Manual and these Bylaws, the Bylaws shall take precedence, and the Governance Authority shall correct the conflicting policy.
 - The Governing Board Secretary shall maintain the current Church Policy Manual and a record of its adoption, revisions, and associated Governing Board actions.
 
 
 
 ## Article 7 - Officers [^7]
 
-- The following officers of the church will be elected at the Annual Meeting for a two-year term: Elders, Head Deacon or Head Deaconess (one elected office), Treasurer, Assistant Treasurer, Head Trustee, Governing Board Secretary, and Missions Coordinator.
+- The following officers of the church will be elected at the Annual Meeting for a two-year term: Elders, Care Ministries Coordinator, Treasurer, Assistant Treasurer, Head Trustee, Governing Board Secretary, and Missions Coordinator.
 
 - The following officers of the church will be appointed annually by the Lead Pastor and confirmed by the Elders and then the Governing Board: Disciplemaking Ministries Director, Worship Ministry Director, Children’s Ministry Director, Youth Ministry Director, and Small Groups & Adult Ministries Director.
 
@@ -135,10 +136,10 @@ Reference to [Section XX Article #]  - is a reference to sections of the 2023 Ma
 
 - Elected Elders must have been actively engaged in a church ministry at Riverwood Community Church for at least one year with proven discipleship skills.  
 
-### Deacons, Deaconesses, and Care Team
-- One Head Deacon or Head Deaconess shall be elected at the Annual Meeting for a two-year term. This single office may be filled by an eligible man or woman, serving under the title Head Deacon or Head Deaconess, respectively. The elected officer shall lead and oversee the Care Team.
-- The Care Team shall oversee ministries of practical service, congregational care, hospitality, and benevolence, including the Food Pantry, Ushers and Security, Welcome Team, and other care-related ministries as established by the Governance Authority.
-- The Head Deacon or Head Deaconess shall administer the Benevolent Fund in accordance with the Church Policy Manual and policies adopted by the Governance Authority.
+### Care Ministries
+- The Care Ministries Coordinator shall be elected at the Annual Meeting for a two-year term. This office may be held by an eligible man or woman.
+- The care ministries of this church shall be under the direction of the Care Ministries Coordinator, who shall provide leadership and oversight to the leaders of those ministries.
+- The Care Ministries Coordinator shall administer the Benevolent Fund and oversee other areas of ministry as deemed necessary by the Governance Authority and documented in the Church Policy Manual.
 
 ### Trustees
 - The Head Trustee will be elected at the Annual Meeting for a two-year term. The Head Trustee will serve as chair of the trustees.
@@ -165,7 +166,7 @@ Reference to [Section XX Article #]  - is a reference to sections of the 2023 Ma
 - The Missions Coordinator shall be elected at the Annual Meeting for a two-year term. 
 
 ### Salary Committee
-- The Salary Committee will consist of the Treasurer, the Vice Chair of the Governing Board, Head Deacon or Head Deaconess, and two others from the congregation.
+- The Salary Committee will consist of the Treasurer, the Vice Chair of the Governing Board, Care Ministries Coordinator, and two others from the congregation.
 
 - The Treasurer will serve as the chair of the Salary Committee.
 
