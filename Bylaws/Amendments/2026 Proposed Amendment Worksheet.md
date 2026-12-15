@@ -13,8 +13,8 @@ This worksheet documents the specific proposed amendments to the adopted January
 | Item | Description | Action | Status |
 | --- | --- | --- | --- |
 | **Amendment 1** | Small Groups & Adult Ministries; discontinue the elected Alliance Men and Alliance Women offices; update Missions Committee representation | Congregational vote | Pending |
-| **Amendment 2** | One elected Head Deacon or Head Deaconess; unified Care Team, Food Pantry, Ushers and Security, Welcome Team, Benevolent Fund, and Salary Committee reference | Congregational vote | Pending |
-| **Amendment 3** | Authorize a Governing Board-adopted Church Policy Manual | Congregational vote | Pending |
+| **Amendment 2** | Replace separate Head Deacon/Deaconess offices with one elected Care Ministries Coordinator; establish care-ministry oversight and Benevolent Fund responsibility | Congregational vote | Pending |
+| **Amendment 3** | Authorize a supplementary Church Policy Manual covering bylaws-defined and additional roles, responsibilities, and ministry assignments, with bylaw precedence | Congregational vote | Pending |
 | **Technical 1** | Correct Missions Coordinator to a two-year term, consistent with Article 9 and previously adopted Amendment 16 (2024) | Governing Board confirmation and member notification under Article 13; no congregational vote | Pending |
 | **Technical 2** | Change residual “Senior Pastor” to “Lead Pastor” in Missions Committee, conforming to adopted 2024 Amendment 1 | Governing Board confirmation and member notification under Article 13; no congregational vote | Pending |
 
@@ -28,17 +28,25 @@ This worksheet documents the specific proposed amendments to the adopted January
 
 **Governance Authority recommendation:** Pending.
 
-### Amendment 2: Unified Deacon/Deaconess and Care Team
+### Amendment 2: Care Ministries Coordinator
 
-**Proposal:** Replace the separate Head Deacon and Head Deaconess elected offices with **one elected Head Deacon or Head Deaconess**, open to eligible men or women, retaining the two-year term and existing Governance Authority seat. Consolidate the deacon and deaconess teams into a unified Care Team, without separate minimum team-size requirements. Explicitly recognize Food Pantry, Ushers and Security, Welcome Team, congregational care, and other assigned care ministries. The Head Deacon or Head Deaconess administers the Benevolent Fund. Coordinator responsibilities, volunteer scheduling, and security policy proposal procedures are administrative matters to be addressed separately in the Church Policy Manual.
+**Proposal:** Replace the separate Head Deacon and Head Deaconess elected offices with **one elected Care Ministries Coordinator**, open to eligible men or women, retaining the two-year term and existing Governance Authority seat. This position provides leadership and oversight to the leaders of the church's care ministries rather than directly coordinating each ministry's daily work. Remove the separate deacon/deaconess committee structures and minimum team-size requirements. The Care Ministries Coordinator administers the Benevolent Fund and may oversee other areas assigned by the Governance Authority and documented in the Church Policy Manual.
 
-**Affected provisions:** Article 6 (Governance Authority membership); Article 7 (elected offices); Article 9 (Deacons/Deaconesses and Salary Committee).
+**Operational details for the Policy Manual — not bylaw text:** The Care Ministries Coordinator provides oversight to the leaders of the Food Pantry, Ushers and Security, Welcome Team, congregational care, and other assigned care ministries. Individual ministry leaders and coordinators manage their areas and volunteer schedules. Security policy proposals may be presented by the Security Coordinator or the Care Ministries Coordinator for Board consideration; adoption belongs to the Governance Authority.
+
+**Denominational review before adoption:** The 2026 C&MA Uniform Constitution for Accredited Churches, Article X, Sections 2–3, still identifies deacons and deaconesses. Confirm with the Great Lakes District that replacing those local elected titles with **Care Ministries Coordinator** is permissible and how the responsibilities of deacons/deaconesses should be recognized. [2026 C&MA Manual, A5-6](https://cdn.cmalliance.org/wordpress/cmalliance/2026-CMA-Manual-English-11-2.pdf#page=75).
+
+**Affected provisions:** Article 6 (Governance Authority membership); Article 7 (elected offices); Article 9 (Care Ministries and Salary Committee).
 
 **Governance Authority recommendation:** Pending.
 
 ### Amendment 3: Church Policy Manual
 
-**Proposal:** Add authorization in Article 6 for an official Church Policy Manual, maintained by the Governing Board Secretary and adopted or revised by Governing Board vote at a properly constituted meeting. The Manual will address operational responsibilities, board meeting cadence, parliamentary procedures, voting procedures where legally authorized, financial administration, ministry processes, and security procedures. It shall not override the bylaws, denomination requirements, or applicable law. This amendment establishes authority for the Manual; it does not automatically adopt any particular voting rule or standalone policy.
+**Proposal:** Add authorization in Article 6 for an official Church Policy Manual, maintained by the Governing Board Secretary and adopted or revised by Governing Board vote at a properly constituted meeting. The Manual will **supplement, not replace,** the Bylaws. It will define the responsibilities and areas of oversight of both roles named in the Bylaws and additional Board-established ministry roles. It may assign additional areas of oversight when the Bylaws do not prescribe otherwise. The Manual will also address administrative and operational procedures. If the Manual and Bylaws conflict, **the Bylaws control and the conflicting policy must be corrected**. This amendment does not automatically adopt any existing policy or authorize any voting method not otherwise permitted.
+
+**Application throughout the Bylaws:** Rather than repeating the same delegation language in Disciplemaking Ministries, Trustees, Other Committees, and every ministry-leader section, the Article 6 provision supplies one general rule applicable to all of them. It cannot be used to change powers, elections, appointments, or committee membership specifically established by the Bylaws.
+
+**Clarification:** Children's Ministry Director, Youth Ministry Director, and Worship Ministry Director are **already named in Article 7** as appointed offices. Their detailed responsibilities would be documented in the Manual, as would the duties of offices and supporting roles not named in the Bylaws.
 
 **Affected provision:** Article 6 (new Church Policy Manual section).
 
@@ -56,7 +64,7 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 
 **Proposed:**
 
-> - The Governance Authority shall consist of all pastors on staff, licensed by The Great Lakes District of The Christian and Missionary Alliance, elders, Head Deacon or Head Deaconess, Head Trustee, Disciplemaking Ministries Director, Secretary and Treasurer. This Board shall consist of at least nine members. 
+> - The Governance Authority shall consist of all pastors on staff, licensed by The Great Lakes District of The Christian and Missionary Alliance, elders, Care Ministries Coordinator, Head Trustee, Disciplemaking Ministries Director, Secretary and Treasurer. This Board shall consist of at least nine members. 
 
 ---
 
@@ -69,9 +77,10 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 **Proposed:**
 
 > ### Church Policy Manual
-> - The Governance Authority shall establish and maintain an official Church Policy Manual containing administrative policies, responsibilities, and operational procedures for the Governance Authority, church committees, and ministries.
+> - The Governance Authority shall establish and maintain an official Church Policy Manual to supplement these Bylaws. The Manual shall define policies, administrative procedures, ministry responsibilities, and areas of oversight for offices and leaders named in these Bylaws, as well as additional roles and ministries established by the Governance Authority.
+> - In areas not otherwise prescribed by these Bylaws, the Governance Authority may establish additional ministries and roles and assign or revise responsibilities and areas of oversight through the Church Policy Manual. Such assignments shall not change the selection, terms, membership, or powers of offices and committees established by these Bylaws.
 > - Policies in the Church Policy Manual may be adopted, amended, or repealed by vote of the Governance Authority at a properly constituted meeting, in accordance with applicable voting requirements. The Manual may address meeting schedules, parliamentary procedures, in-person and electronic voting procedures where authorized, financial administration, ministry operations, and safety and security policies.
-> - No policy or procedure shall supersede or conflict with these Bylaws, applicable law, or the governing documents of The Christian and Missionary Alliance. The Church Policy Manual shall not amend these Bylaws.
+> - The Church Policy Manual shall not supersede or conflict with these Bylaws, applicable law, or the governing documents of The Christian and Missionary Alliance. In any conflict between the Manual and these Bylaws, the Bylaws shall take precedence, and the Governance Authority shall correct the conflicting policy.
 > - The Governing Board Secretary shall maintain the current Church Policy Manual and a record of its adoption, revisions, and associated Governing Board actions.
 
 ---
@@ -84,7 +93,7 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 
 **Proposed:**
 
-> - The following officers of the church will be elected at the Annual Meeting for a two-year term: Elders, Head Deacon or Head Deaconess (one elected office), Treasurer, Assistant Treasurer, Head Trustee, Governing Board Secretary, and Missions Coordinator.
+> - The following officers of the church will be elected at the Annual Meeting for a two-year term: Elders, Care Ministries Coordinator, Treasurer, Assistant Treasurer, Head Trustee, Governing Board Secretary, and Missions Coordinator.
 
 ---
 
@@ -100,7 +109,7 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 
 ---
 
-### Article 9 — Deacons, Deaconesses, and Care Team (A2)
+### Article 9 — Care Ministries (A2)
 
 **Current (January 2024):**
 
@@ -118,10 +127,10 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 
 **Proposed:**
 
-> ### Deacons, Deaconesses, and Care Team
-> - One Head Deacon or Head Deaconess shall be elected at the Annual Meeting for a two-year term. This single office may be filled by an eligible man or woman, serving under the title Head Deacon or Head Deaconess, respectively. The elected officer shall lead and oversee the Care Team.
-> - The Care Team shall oversee ministries of practical service, congregational care, hospitality, and benevolence, including the Food Pantry, Ushers and Security, Welcome Team, and other care-related ministries as established by the Governance Authority.
-> - The Head Deacon or Head Deaconess shall administer the Benevolent Fund in accordance with the Church Policy Manual and policies adopted by the Governance Authority.
+> ### Care Ministries
+> - The Care Ministries Coordinator shall be elected at the Annual Meeting for a two-year term. This office may be held by an eligible man or woman.
+> - The care ministries of this church shall be under the direction of the Care Ministries Coordinator, who shall provide leadership and oversight to the leaders of those ministries.
+> - The Care Ministries Coordinator shall administer the Benevolent Fund and oversee other areas of ministry as deemed necessary by the Governance Authority and documented in the Church Policy Manual.
 
 ---
 
@@ -157,7 +166,7 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 
 **Proposed:**
 
-> - The Salary Committee will consist of the Treasurer, the Vice Chair of the Governing Board, Head Deacon or Head Deaconess, and two others from the congregation.
+> - The Salary Committee will consist of the Treasurer, the Vice Chair of the Governing Board, Care Ministries Coordinator, and two others from the congregation.
 
 ---
 
@@ -172,4 +181,5 @@ The proposed text below is **consolidated** and assumes Amendments 1–3 all pas
 - The 2024 adopted bylaws remain unchanged, as do the pre-existing 2026 draft, policies, and procedures.
 - Only the provisions displayed in this worksheet have been altered in the separate proposed working copy; unrelated text, spelling, references, and governance requirements are intentionally unchanged.
 - Each substantive amendment requires action under Article 13; the technical corrections require the Board confirmation and membership notification provided there.
+- **Before submitting Amendment 2 for adoption**, obtain Great Lakes District guidance on the new Care Ministries Coordinator title and its relationship to the deacon and deaconess functions named in the C&MA Uniform Constitution.
 - The proposed copy is **not** an adopted or operative bylaw document. Prepare a final adopted text only after the outcomes and any necessary conforming changes are known.
